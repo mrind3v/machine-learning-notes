@@ -32,10 +32,17 @@ The entire issue is rooted in the derivative of the ReLU function and its effect
     *   The ReLU activation is  $a=\max \left(0,z\right)$ .
         
     *   The derivative of ReLU, which is essential for backpropagation, is:
+
+$$
+f'(z) = \frac{da}{dz} =
+\begin{cases}
+1 & \text{if } z > 0, \\
+0 & \text{if } z \leq 0
+\end{cases}
+$$
+
         
-        $$
-        f^{′}\left(z\right)=\frac{da}{dz}=\left{10​if z>0if z\le 0​
-        $$
+
         
 2.  **Gradient Calculation via Chain Rule:** The gradient of the loss ( $L$ ) with respect to a weight ( $w_{i}$ ) is found using the chain rule:
     
